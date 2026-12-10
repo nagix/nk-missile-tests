@@ -4536,6 +4536,30 @@
 			"bearing": 70,
 			"outcome": "unknown",
 			"description": "2発の実験の内の2発目"
+		}, {
+			"date": "2026-12-10",
+			"time": "16:04 (JST)",
+			"series": 1,
+			"missile": "unknown",
+			"facility": "chunghwa",
+			"landing": "sea-of-japan",
+			"apogee": "70",
+			"distance": "560",
+			"bearing": 72,
+			"outcome": "unknown",
+			"description": "2発の実験の内の1発目"
+		}, {
+			"date": "2026-12-10",
+			"time": "16:16 (JST)",
+			"series": 2,
+			"missile": "unknown",
+			"facility": "chunghwa",
+			"landing": "sea-of-japan",
+			"apogee": "70",
+			"distance": "590",
+			"bearing": 72,
+			"outcome": "unknown",
+			"description": "2発の実験の内の2発目"
 		}],
 		"year": 2026
 	}]

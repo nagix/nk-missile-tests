@@ -4534,6 +4534,30 @@
 			"bearing": 70,
 			"outcome": "unknown",
 			"description": "2 of 2"
+		}, {
+			"date": "2026-12-10",
+			"time": "07:04 (UTC)",
+			"series": 1,
+			"missile": "unknown",
+			"facility": "chunghwa",
+			"landing": "sea-of-japan",
+			"apogee": "70",
+			"distance": "560",
+			"bearing": 72,
+			"outcome": "unknown",
+			"description": "1 of 2"
+		}, {
+			"date": "2026-12-10",
+			"time": "07:16 (UTC)",
+			"series": 2,
+			"missile": "unknown",
+			"facility": "chunghwa",
+			"landing": "sea-of-japan",
+			"apogee": "70",
+			"distance": "590",
+			"bearing": 72,
+			"outcome": "unknown",
+			"description": "2 of 2"
 		}],
 		"year": 2026
 	}]
